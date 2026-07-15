@@ -11,3 +11,10 @@
 - Promise
 - async/await 
 - fetch API from jsonplaceholder
+
+## Day 3: DOM Manipulation + API
+[Click for Code](./d-3)
+- Fetch API with async/await
+- Display data in HTML using DOM
+- Create dynamic cards with map() and template literals
+- Basic CSS Grid for layout
