@@ -18,3 +18,11 @@
 - Display data in HTML using DOM
 - Create dynamic cards with map() and template literals
 - Basic CSS Grid for layout
+
+## Day 4: Events + Dynamic Loading
+[Click for Code](./d-4)
+- "Load More" Button with `addEventListener`
+- Load data in chunks using `slice()`
+- CSS Hover Animation with `transition`
+- Better UI/UX for API data
+

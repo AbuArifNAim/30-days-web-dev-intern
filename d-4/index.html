@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 4 - Load More Posts</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 20px; text-align: center; }
+    .container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 20px; }
+    .card { 
+      background: white; padding: 15px; border-radius: 8px; 
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+      transition: transform 0.3s; /* Animation এর জন্য */
+    }
+    .card:hover {
+      transform: translateY(-5px); /* Mouse নিলে উপরে উঠবে */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    #loadMore {
+      padding: 10px 20px; border: none; background: #007bff; 
+      color: white; border-radius: 5px; cursor: pointer; font-size: 16px;
+    }
+    #loadMore:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>Day 4: Load More Posts</h1>
+  <div id="posts" class="container">
+    Loading...
+  </div>
+  <button id="loadMore">Load More</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
