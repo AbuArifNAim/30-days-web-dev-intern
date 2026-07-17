@@ -28,9 +28,9 @@
 
 ## Day 5: Form Validation + DOM Update
 [Click for Code](./d-5)
-- HTML Form বানানো
-- `submit` event + `e.preventDefault()`
-- Client Side Validation for empty input
-- নতুন ডাটা `unshift()` দিয়ে Array এর শুরুতে অ্যাড
-- Form Submit এর পর DOM Update
+- Built HTML Form to create new posts
+- Handled `submit` event with `e.preventDefault()`
+- Implemented Client-Side Validation for empty inputs
+- Added new data to the beginning of array using `unshift()`
+- Dynamically updated DOM after form submission
 
