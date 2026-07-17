@@ -26,3 +26,11 @@
 - CSS Hover Animation with `transition`
 - Better UI/UX for API data
 
+## Day 5: Form Validation + DOM Update
+[Click for Code](./d-5)
+- HTML Form বানানো
+- `submit` event + `e.preventDefault()`
+- Client Side Validation for empty input
+- নতুন ডাটা `unshift()` দিয়ে Array এর শুরুতে অ্যাড
+- Form Submit এর পর DOM Update
+

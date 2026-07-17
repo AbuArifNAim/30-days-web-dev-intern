@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 5 - Add New Post</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+    .form-container { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+    input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 10px 20px; border: none; background: #28a745; color: white; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #218838; }
+    .error { color: red; font-size: 14px; }
+    .container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+  </style>
+</head>
+<body>
+  <h1>Day 5: Add New Post</h1>
+
+  <div class="form-container">
+    <h3>Create New Post</h3>
+    <form id="postForm">
+      <input type="text" id="title" placeholder="Post Title">
+      <p id="titleError" class="error"></p>
+      <textarea id="body" placeholder="Post Body" rows="3"></textarea>
+      <p id="bodyError" class="error"></p>
+      <button type="submit">Add Post</button>
+    </form>
+  </div>
+
+  <div id="posts" class="container">
+    Loading...
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
