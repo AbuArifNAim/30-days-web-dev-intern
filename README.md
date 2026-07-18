@@ -34,3 +34,9 @@
 - Added new data to the beginning of array using `unshift()`
 - Dynamically updated DOM after form submission
 
+## Day 6: Search + Filter Feature
+[Click for Code](./d-6)
+- Real-time Search using `input` event
+- Filter array with `filter()` + `includes()`
+- Case insensitive search with `toLowerCase()`
+- Show "No results" message

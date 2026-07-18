@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 6 - Search Filter</title>
+  <style>
+    body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+    .search-container { margin-bottom: 20px; }
+    #searchInput { width: 100%; padding: 12px; font-size: 16px; border: 2px solid #ddd; border-radius: 8px; }
+    .container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .no-result { text-align: center; color: #888; grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+  <h1>Day 6: Search Posts</h1>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search by title...">
+  </div>
+
+  <div id="posts" class="container">
+    Loading...
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
