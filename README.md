@@ -40,3 +40,10 @@
 - Filter array with `filter()` + `includes()`
 - Case insensitive search with `toLowerCase()`
 - Show "No results" message
+
+## Day 7: Dark Mode + LocalStorage
+[Click for Code](./d-7)
+- CSS Variables for easy theming
+- Toggle `dark` class on `body`
+- Save user preference with `localStorage.setItem()`
+- Load saved theme on page load with `localStorage.getItem()`
